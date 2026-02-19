@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 
+   Cleared default Vite #root styles to allow full-width layout 
+   and removed generic padding/margin constraints.
+*/
+#root {
+  width: 100%;
+}
